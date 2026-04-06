@@ -1,0 +1,7 @@
+name: creating-springboot-projects
+version: 1.0.0
+description: Guidance for creating Spring Boot projects, including architectural templates and service patterns.
+author: Juan Manuel Tartaglia
+license: MIT
+type: skill
+target: all
